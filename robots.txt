@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio.mamaeva.workers.dev/sitemap.xml
+Sitemap: https://mamaevadesign.github.io/sitemap.xml
